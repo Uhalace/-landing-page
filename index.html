@@ -1,0 +1,278 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IBMC</title>
+</head>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+html, body {
+  scroll-behavior: smooth;
+  font-family: 'Segoe UI', sans-serif;
+  width: 100%;
+/*   overflow:hidden; */
+}
+
+.menu {
+  width: 100%;
+  background-color: black;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  position: relative;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.menu-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.menu-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.menu-links li a:hover {
+  color: #FFD700;
+}
+
+.bloco {
+  min-height: 100vh;
+  padding-top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+}
+.sobre{
+  background-image: url("https://seguirjesus.com.br/wp-content/uploads/2014/08/oracao-louvando-a-Deus.jpg");
+}
+.back-inicio{
+  background-image: url("https://fasbam.edu.br/wp-content/uploads/2019/07/Igreja-Greco-Cato%CC%81lica-Ucraniana-Imaculada-Conceic%CC%A7a%CC%83o-de-Hamtramck-EUA.jpg");
+}
+.culto{
+   background-image: url("https://media.istockphoto.com/id/484308927/pt/foto/elogio-evento-em-uma-igreja-local.jpg?s=612x612&w=0&k=20&c=pcRX9yIDCWTs3UNjV3PHA8yoLKQ8znQB-PsU_d6p20A=");
+}
+.contatos{
+   background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMd_7bQUKAkiQHsTRzbA5VrNZ4FnIyKsjfb5laz4bzeEitD6Q4WIgBDDiJftpGAunfbig&usqp=CAU");
+}
+.fundo {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  
+  
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.inicio-conteudo {
+  position: relative;
+  z-index: 2;
+  color: white;
+  padding: 20px;
+  max-width: 800px;
+}
+
+.inicio-topo {
+  font-family: 'Vivaldi', cursive;
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.corpo-inicio {
+  font-family: 'Baskerville Old Face', serif;
+  font-size: 1.5rem;
+  line-height: 1.6;
+  text-align: justify;
+}
+ .calender {
+    display: flex;
+    gap: 20px; /* Espaço entre os blocos */
+    justify-content: center; /* Centraliza os dois blocos na tela */
+    flex-wrap: wrap; /* Permite que eles empilhem em telas pequenas */
+  }
+
+  .calender .left,
+  .calender .right {
+    background-color: transparent;
+    padding: 20px;
+    border-radius: 8px;
+    width: 250px; /* ou qualquer valor fixo ou flexível */
+    box-shadow: 0 2px 5px rgba(20,50,50,0.9);
+    text-align:center;
+   
+  }
+
+  .corpo-inicio {
+    margin: 5px 0;
+  }
+
+/* Responsivo - Mobile */
+@media (max-width: 768px) {
+  .menu-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: black;
+    width: 100%;
+    flex-direction: column;
+    display: none;
+  }
+
+  .menu-links li {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  #menu-toggle:checked ~ .menu-links {
+    display: flex;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .inicio-topo {
+    font-size: 2rem;
+  }
+
+  .corpo-inicio {
+    font-size: 1rem;
+  }
+}
+
+  </style>
+<body>
+  <header class="menu">
+    <nav>
+      <div class="logo">IBMC</div>
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="menu-icon">&#9776;</label>
+      <ul class="menu-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#cultos">Cultos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="bloco" id="inicio">
+    <div class="fundo back-inicio">
+      <div class="overlay"></div>
+      <div class="inicio-conteudo">
+        <p class="inicio-topo">Seja bem-vindo</p>
+        <p class="inicio-topo">Igreja Batista Monte Carmelo</p>
+        <p class="corpo-inicio">
+          Deus esconde seus tesouros mais preciosos nas nossas experiências mais difíceis e doloridas.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco" id="sobre">
+   <div class="fundo sobre">
+      <div class="overlay"></div>
+      <div class="inicio-conteudo">
+        <p class="inicio-topo">Sobre nós</p>
+        <p class="corpo-inicio">
+         Somos uma igreja que acredita em um evangelho que se aproxima, pensamos em um evangelho que não desiste das pessoas, pensamos em uma igreja que o pecado será tratado com rigor, mas o pecador será tratado com amor.
+
+Somos um lugar de encorajadores, Deus nos disse segurar as mãos uns dos outros e fale “bora”, vamos chegar até o final juntos, ninguém irá ficar pra trás.
+
+Somos uma igreja evangelizadora, alegre e vibrante, intercessora, centrada na Palavra, chamada a comunhão e discipuladora. 
+
+Nossa visão é levar cada pessoa a um relacionamento público e crescente com Jesus.
+
+Carregamos como missão ganhar 10% da cidade onde Lagoinha está plantada.
+
+Lagoinha é Grande Para Servir e Pequena Para Se Importar.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco" id="cultos">
+    <div class="fundo culto">
+      <div class="overlay"></div>
+      <div class="inicio-conteudo">
+        <p class="inicio-topo">Cultos</p>
+        <div class="calender">
+  <div class="left">
+    <h3>Todas as Sextas</h3>
+    <p class="corpo-inicio">Culto de oração e doutrina</p>
+    <p class="corpo-inicio">Às 19:00</p>
+  </div>
+  <div class="right">
+    <h3>Domingo</h3>
+    <p class="corpo-inicio">Culto de louvor</p>
+    <p class="corpo-inicio">Às 19:00</p>
+  </div>
+</div>
+    </div>
+  </section>
+
+  <section class="bloco" id="contato">
+     <div class="fundo contatos">
+      <div class="overlay"></div>
+      <div class="inicio-conteudo">
+        <p class="inicio-topo">Contatos</p>
+        <p class="corpo-inicio">
+         Endereço: Fazenda do Povo <br>
+         Cidade: Ipiaú-BA
+        </p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
